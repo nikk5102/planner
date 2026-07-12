@@ -1138,4 +1138,4 @@ const striverSteps = [
 
 const englishTopics = days.map(d => ({day:d.day, date:d.date, topic:d.english}));
 
-const plannerStart = { year: 2026, monthIndex: 5, date: 1 };
+const plannerStart = { year: 2026, monthIndex: 7, date: 10 };
